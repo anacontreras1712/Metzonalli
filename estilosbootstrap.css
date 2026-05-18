@@ -1,0 +1,373 @@
+body{
+
+background:#FFFFFF;
+
+font-family:'DM Sans', sans-serif;
+
+margin:0;
+
+padding:0;
+
+}
+
+
+.navbar{
+
+padding:15px 0;
+
+}
+
+
+
+.nav-link{
+
+color:#333 !important;
+
+margin-left:15px;
+
+}
+
+
+
+.nav-link:hover{
+
+color:#B93E37 !important;
+
+}
+
+
+
+
+.login-section{
+
+min-height:90vh;
+
+display:flex;
+
+align-items:center;
+
+padding:40px 0;
+	
+	background-color: #F2EFC4
+
+}
+
+
+
+.card{
+
+border-radius:75px;
+
+}
+
+
+
+.card-body{
+
+padding:50px;
+	border-radius: 25px;
+
+}
+
+
+
+
+.form-control{
+
+height:50px;
+
+border-radius:15px;
+
+}
+
+
+
+
+.btn-success{
+
+background:#6d8a6d;
+
+border:none;
+
+border-radius:15px;
+
+padding:12px;
+
+}
+
+
+
+.btn-success:hover{
+
+background:#58725a;
+
+}
+
+
+
+
+h1,h3,h5{
+
+font-weight:600;
+
+}
+
+
+
+
+label{
+
+margin-left:5px;
+
+}
+
+
+
+
+a{
+
+text-decoration:none;
+  }
+
+/* Cuenta agendar */
+
+
+.d-flex{
+	
+	color: white;
+	background-color: none;
+}
+
+.flex-column{
+	background-color: #DA3D5A;
+		
+		
+}
+
+.nav-link{
+
+color:#333 !important;
+
+margin-left:15px;
+
+}
+
+
+
+.form-control{
+
+height:50px;
+
+border-radius:15px;
+
+}
+
+
+
+
+.btn-success{
+
+background:#6d8a6d;
+
+border:none;
+
+border-radius:15px;
+
+padding:12px;
+
+}
+
+
+
+.btn-success:hover{
+
+background:#58725a;
+
+}
+
+
+
+
+h1,h2,h5{
+
+font-weight:600;
+
+}
+
+
+
+
+footer a{
+
+text-decoration:none;
+
+}
+
+
+
+footer a:hover{
+    color: #ccc;
+}
+
+.py-5{
+	background-color: #DA3D5A;
+}
+
+
+
+
+
+
+
+
+/*Css para tratamientos*/
+
+.row .col-sm-12.text-center h1 {
+    background-color: #DA3C5A;
+    height: 80px;
+    color: #FFFFFF;
+    padding-top: 15px;
+}
+
+.card-body.tarjeta-tratamiento {
+    padding: 15px;
+    background-color: #FFFFFF;
+}
+
+.tarjeta-tratamiento .card-title {
+    color: #333333;
+    font-size: 14px;
+    text-align: center;
+    height: 30px;
+}
+
+.tarjeta-imagen .card-img-top{
+	height: 150px;
+    object-fit: cover;
+    width: 100%;
+}
+
+
+
+.row .col-sm-5 .rounded {
+	height: 500px;
+    object-fit: cover;
+    width: 100%;
+}
+.row .col-sm-12 h2 {
+	 background-color: #DA3C5A;
+    height: 80px;
+    color: #FFFFFF;
+    padding-top: 15px;
+}
+#txto1 #usuario h2 {
+    color: #000000;
+}
+.row .col-sm-4 .cserv1 {
+    height: 450px;
+    width: 100%;
+    border-radius: 200px 200px 0px 0px;
+    padding: 20px 10px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-size: cover;
+    background-image: url("../image/Tratamientos2.png");
+}
+.col-sm-4 .cserv1 .btn-tratamientos {
+	background-color: #A91B29;
+    width: 250px;
+    height: 100px;
+    margin-top: 320px;
+    margin-left: 0px;
+    border-radius: 70px;
+	color: #FFFFFF;
+}
+
+.col-sm-4 .cserv2 .btn-contacto {
+	background-color: #A91B29;
+    width: 250px;
+    height: 100px;
+    margin-top: 320px;
+    margin-left: 0px;
+    border-radius: 70px;
+	color: #FFFFFF;
+}
+
+.col-sm-4 .cserv3 .btn-agendar {
+	background-color: #A91B29;
+    width: 250px;
+    height: 100px;
+    margin-top: 320px;
+    margin-left: 0px;
+    border-radius: 70px;
+	color: #FFFFFF;
+}
+.row .col-sm-4 .cserv2 {
+	height: 450px;
+    width: 100%;
+    border-radius: 200px 200px 0px 0px;
+    padding: 20px 10px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-size: cover;
+    background-image: url("../image/Test2.png");
+}
+.row .col-sm-4 .cserv3 {
+	height: 450px;
+    width: 100%;
+    border-radius: 200px 200px 0px 0px;
+    padding: 20px 10px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-size: cover;
+    background-image: url("../image/calendario.png");
+}
+
+
+
+/*css carrito*/
+
+.titserv h1{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;	
+}
+
+.col-sm-4.d-flex.justify-content-center .caja-producto .detalles {
+	color: #000000
+}
+
+
+
+
+/*css index*/
+.hero{
+	background-color: #A91B29
+}
+
+
+.display-4{
+	color: white
+}
+.lead{
+	color: white
+}
+
+
+.card-body.tarjeta-in{
+	
+	background-color: #EF3E5B
+		
+}
+
+.card-body.tarjeta-in{
+	color: white  }
